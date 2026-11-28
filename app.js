@@ -1160,7 +1160,7 @@ async function openCompatibility(id) {
 
 async function readFile(file) {
   if (!file) return;
-  if (file.size > 2 * 1024 * 1024) { $("#editorError").textContent = "这份 HTML 超过 2 MB 了。"; return; }
+  if (file.size > 5 * 1024 * 1024) { $("#editorError").textContent = "这份 HTML 超过 5 MB 了。"; return; }
   const html = await file.text(); const meta = extractMeta(html, file.name);
   $("#htmlInput").value = html;
   if (!$("#titleInput").value.trim()) $("#titleInput").value = meta.title;
