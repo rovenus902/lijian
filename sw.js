@@ -1,5 +1,5 @@
-const CACHE = "lijian-shell-v18";
-const SHELL = ["./", "./index.html", "./styles.css?v=7.0.5", "./app.js?v=7.0.5", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
+const CACHE = "lijian-shell-v19";
+const SHELL = ["./", "./index.html", "./styles.css?v=7.0.6", "./app.js?v=7.0.6", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));
